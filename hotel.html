@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d302b">
+  <meta name="description" content="Hotel Pilihan ? jelajahi pesona Indonesia.">
+  <title>Hotel Pilihan | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span><span class="top-dot"></span> Wonderful Indonesia · Explore more, discover yourself</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Indonesian Tourism beranda">
+        <span class="brand-symbol"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Menu utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link" href="destinasi.html">Destinasi</a>
+        <a class="nav-link" href="budaya.html">Budaya</a>
+        <a class="nav-link active" href="hotel.html">Hotel</a>
+        <a class="nav-link" href="tentang.html">Tentang</a>
+        <a class="nav-cta" href="rencana.html">Rencanakan perjalanan <span>↗</span></a>
+      </nav>
+      <div class="nav-tools" aria-label="Pengaturan bahasa dan mata uang">
+        <label class="language-control"><span aria-hidden="true">文</span><select id="languageSelect" aria-label="Pilih bahasa"><option value="id">Indonesia</option><option value="en">English</option></select></label>
+        <button class="currency-toggle" id="currencyToggle" type="button" aria-expanded="false" aria-controls="currencyPanel">IDR <span>⌄</span></button>
+        <div class="currency-panel" id="currencyPanel" hidden>
+          <label for="displayCurrency">Tampilkan semua harga dalam</label><select class="display-currency" id="displayCurrency" aria-label="Pilih mata uang"><option value="IDR">Rupiah (IDR)</option><option value="USD">Dolar AS (USD)</option></select><label class="converter-label" for="idrAmount">Konversi nominal lain dari IDR ke USD</label>
+          <div class="currency-input-row"><span>Rp</span><input id="idrAmount" type="number" min="0" step="1000" value="1000000" inputmode="decimal"></div>
+          <output id="usdAmount" for="idrAmount">Memuat kurs…</output>
+          <small id="exchangeRateNote" aria-live="polite">Kurs diperbarui otomatis.</small>
+        </div>
+        <div id="google_translate_element" class="google-translate-widget" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hotel-section section-pad" id="hotel">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">05 / STAY IN COMFORT</div><p class="overline">PILIHAN AKOMODASI</p><h2>Istirahat dengan<br><em>cerita tersendiri.</em></h2></div>
+          <p class="heading-note">Pilihan hotel di Bali, Yogyakarta, Labuan Bajo, Padang, dan Medan. Harga per malam bersifat indikatif.</p>
+        </div>
+        <div class="hotel-grid">
+          <article class="hotel-card">
+            <div class="hotel-image"><img src="https://bynder.onthebeach.co.uk/m/5b6174922f1c5e6d/original/The-Apurva-Kempinski-Bali-Indonesia-Bali-General-view-4.jpg" alt="Pemandangan kolam dan taman The Apurva Kempinski Bali" loading="lazy"><span class="hotel-location">BALI · NUSA DUA</span><span class="hotel-rating">★ 4,7</span></div>
+            <div class="hotel-info"><div class="hotel-topline"><span class="hotel-class">LUXURY RESORT · 5 STAR</span><span class="hotel-reviews">Ulasan tamu</span></div><h3>The Apurva Kempinski Bali</h3><p class="hotel-address">Jl. Raya Nusa Dua Selatan No. 4, Benoa, Kuta Selatan, Badung, Bali 80361.</p><p class="hotel-contact">☎ +62 361 209 2288 <span>Check-in 15.00 · Check-out 12.00</span></p><div class="amenities"><span>Kolam renang</span><span>Spa</span><span>Restoran</span><span>Fitness center</span><span>Beach access</span></div><div class="hotel-foot"><div><small>Harga indikatif / malam</small><strong class="money-price" data-idr="4900000" data-money-suffix="+">Rp4.900.000+</strong></div><button class="btn btn-small choose-hotel" data-hotel="apurva">Pilih hotel <span>↗</span></button></div></div>
+          </article>
+          <article class="hotel-card">
+            <div class="hotel-image"><img src="https://images.harpersbazaar.co.id/unsafe/0x0/smart/media/body_4bcbb2506790468b9f3f354acebdd100.jpg" alt="Kolam renang di courtyard Hotel Tentrem Yogyakarta" loading="lazy"><span class="hotel-location">YOGYAKARTA · JETIS</span><span class="hotel-rating">★ 4,8</span></div>
+            <div class="hotel-info"><div class="hotel-topline"><span class="hotel-class">UPSCALE HOTEL · 5 STAR</span><span class="hotel-reviews">Ulasan tamu</span></div><h3>Hotel Tentrem Yogyakarta</h3><p class="hotel-address">Jl. P. Mangkubumi No. 72A, Cokrodiningratan, Jetis, Kota Yogyakarta, DI Yogyakarta 55233.</p><p class="hotel-contact">☎ +62 274 641 5555 <span>Check-in 15.00 · Check-out 12.00</span></p><div class="amenities"><span>Kolam renang</span><span>Spa & wellness</span><span>Restoran</span><span>Tennis court</span><span>Kids facilities</span></div><div class="hotel-foot"><div><small>Harga mulai dari / malam</small><strong class="money-price" data-idr="2025000">Rp2.025.000</strong></div><button class="btn btn-small choose-hotel" data-hotel="tentrem">Pilih hotel <span>↗</span></button></div></div>
+          </article>
+          <article class="hotel-card">
+            <div class="hotel-image"><img src="https://content.r9cdn.net/rimg/himg/5b/81/49/leonardo-6016969-145724670-518529.jpg?crop=true&height=630&width=1200" alt="Infinity pool Meruorah menghadap teluk Labuan Bajo" loading="lazy"><span class="hotel-location">LABUAN BAJO · MARINA</span><span class="hotel-rating">★ 4,9</span></div>
+            <div class="hotel-info"><div class="hotel-topline"><span class="hotel-class">WATERFRONT HOTEL · 5 STAR</span><span class="hotel-reviews">Ulasan tamu</span></div><h3>Meruorah Komodo Labuan Bajo</h3><p class="hotel-address">Kawasan Marina, Jl. Soekarno Hatta, Labuan Bajo, Manggarai Barat, Nusa Tenggara Timur 86711.</p><p class="hotel-contact">☎ +62 385 244 0234 <span>Check-in 15.00 · Check-out 12.00</span></p><div class="amenities"><span>Infinity pool</span><span>Spa</span><span>Gym</span><span>Rooftop bar</span><span>Restoran</span></div><div class="hotel-foot"><div><small>Harga indikatif / malam</small><strong class="money-price" data-idr="2170000" data-money-suffix="+">Rp2.170.000+</strong></div><button class="btn btn-small choose-hotel" data-hotel="meruorah">Pilih hotel <span>↗</span></button></div></div>
+          </article>
+          <article class="hotel-card">
+            <div class="hotel-image"><img src="assets/images/pangeran-beach-padang.jpg" alt="Kolam renang dan bangunan Pangeran Beach Hotel di Padang" loading="lazy"><span class="hotel-location">PADANG &middot; SUMATRA BARAT</span><span class="hotel-rating">&#9733; 4,4</span></div>
+            <div class="hotel-info"><div class="hotel-topline"><span class="hotel-class">HOTEL TEPI PANTAI &middot; 4 STAR</span><span class="hotel-reviews">Ulasan tamu</span></div><h3>Pangeran Beach Hotel</h3><p class="hotel-address">Jl. Ir. H. Juanda No. 79, Flamboyan Baru, Padang Barat, Kota Padang, Sumatra Barat 25115.</p><p class="hotel-contact">&#9742; +62 751 705 1333 <span>WhatsApp +62 811 7081 333 &middot; Check-in 14.00 &middot; Check-out 12.00</span></p><div class="amenities"><span>Kolam renang outdoor</span><span>Restoran & lounge</span><span>Fitness center</span><span>Akses pantai</span><span>Wi-Fi</span></div><div class="hotel-foot"><div><small>Harga indikatif / malam</small><strong class="money-price" data-idr="650000">Rp650.000</strong></div><button class="btn btn-small choose-hotel" data-hotel="pangeran">Pilih hotel <span>&#8599;</span></button></div></div>
+          </article>
+          <article class="hotel-card">
+            <div class="hotel-image"><img src="assets/images/medan.webp" alt="Kolam renang hotel di Medan" loading="lazy"><span class="hotel-location">MEDAN &middot; SUMATRA UTARA</span><span class="hotel-rating">&#9733; 4,6</span></div>
+            <div class="hotel-info"><div class="hotel-topline"><span class="hotel-class">LUXURY CITY HOTEL &middot; 5 STAR</span><span class="hotel-reviews">Ulasan tamu</span></div><h3>JW Marriott Hotel Medan</h3><p class="hotel-address">Jl. Putri Hijau No. 10, Kesawan, Medan Barat, Kota Medan, Sumatra Utara.</p><p class="hotel-contact"><span>Check-in 15.00 &middot; Check-out 12.00</span></p><div class="amenities"><span>Infinity pool</span><span>Spa</span><span>Fitness center</span><span>Restoran</span><span>Sauna</span></div><div class="hotel-foot"><div><small>Harga indikatif / malam</small><strong class="money-price" data-idr="1500000">Rp1.500.000</strong></div><button class="btn btn-small choose-hotel" data-hotel="jwmedan">Pilih hotel <span>&#8599;</span></button></div></div>
+          </article>
+        </div>
+        <div class="hotel-disclaimer"><span>ⓘ</span><p><strong>Informasi harga:</strong> harga yang ditampilkan merupakan referensi awal untuk keperluan demonstrasi dan dapat berubah sesuai tanggal, tipe kamar, pajak, serta ketersediaan. Konfirmasi tarif akhir langsung kepada hotel sebelum membayar. Peringkat ditampilkan sebagai referensi, bukan jaminan pengalaman.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-symbol"><span></span><span></span><span></span></span><span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span></a><p>Temukan keindahan alam, kekayaan budaya, dan keramahan Indonesia. Perjalananmu, cerita baru.</p></div>
+      <div class="footer-column"><strong>Jelajahi</strong><a href="destinasi.html">Destinasi</a><a href="budaya.html">Budaya</a><a href="hotel.html">Hotel</a><a href="rencana.html">Pemesanan</a></div>
+      <div class="footer-column"><strong>Informasi</strong><a href="tentang.html">FAQ perjalanan</a></div>
+      
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Indonesian Tourism</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'id',includedLanguages:'en',autoDisplay:false},'google_translate_element');}</script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+</body>
+</html>

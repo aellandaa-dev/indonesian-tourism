@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d302b">
+  <meta name="description" content="Destinasi Indonesia ? jelajahi pesona Indonesia.">
+  <title>Destinasi Indonesia | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span><span class="top-dot"></span> Wonderful Indonesia · Explore more, discover yourself</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Indonesian Tourism beranda">
+        <span class="brand-symbol"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Menu utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link active" href="destinasi.html">Destinasi</a>
+        <a class="nav-link" href="budaya.html">Budaya</a>
+        <a class="nav-link" href="hotel.html">Hotel</a>
+        <a class="nav-link" href="tentang.html">Tentang</a>
+        <a class="nav-cta" href="rencana.html">Rencanakan perjalanan <span>↗</span></a>
+      </nav>
+      <div class="nav-tools" aria-label="Pengaturan bahasa dan mata uang">
+        <label class="language-control"><span aria-hidden="true">文</span><select id="languageSelect" aria-label="Pilih bahasa"><option value="id">Indonesia</option><option value="en">English</option></select></label>
+        <button class="currency-toggle" id="currencyToggle" type="button" aria-expanded="false" aria-controls="currencyPanel">IDR <span>⌄</span></button>
+        <div class="currency-panel" id="currencyPanel" hidden>
+          <label for="displayCurrency">Tampilkan semua harga dalam</label><select class="display-currency" id="displayCurrency" aria-label="Pilih mata uang"><option value="IDR">Rupiah (IDR)</option><option value="USD">Dolar AS (USD)</option></select><label class="converter-label" for="idrAmount">Konversi nominal lain dari IDR ke USD</label>
+          <div class="currency-input-row"><span>Rp</span><input id="idrAmount" type="number" min="0" step="1000" value="1000000" inputmode="decimal"></div>
+          <output id="usdAmount" for="idrAmount">Memuat kurs…</output>
+          <small id="exchangeRateNote" aria-live="polite">Kurs diperbarui otomatis.</small>
+        </div>
+        <div id="google_translate_element" class="google-translate-widget" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="destinations-section section-pad" id="destinasi">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">02 / PLACES TO GO</div><p class="overline">PILIH PETUALANGANMU</p><h2>Destinasi <em>pilihan.</em></h2></div>
+          <p class="heading-note">Dari lanskap tropis hingga peninggalan peradaban. Mulai perjalananmu dari tempat yang paling memanggil.</p>
+        </div>
+        <div class="category-row" aria-label="Kategori destinasi">
+          <button class="category-chip selected" data-dest-filter="all">Semua destinasi</button>
+          <button class="category-chip" data-dest-filter="bahari">Bahari</button>
+          <button class="category-chip" data-dest-filter="alam">Alam</button>
+          <button class="category-chip" data-dest-filter="budaya">Budaya & heritage</button>
+        </div>
+        <div class="destination-grid" id="destinationGrid">
+          <article class="destination-card destination-large" data-category="bahari alam">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Wayag%20Island,%20Raja%20Ampat%20(14280693998).jpg?width=1600" alt="Pulau-pulau karst Wayag dan laut Raja Ampat" loading="lazy">
+            <div class="card-gradient"></div><div class="destination-number">01 — PAPUA BARAT DAYA</div>
+            <div class="destination-copy"><span class="tag-light">MARINE WONDER</span><h3>Raja Ampat</h3><p>Labirin pulau karst, laguna jernih, dan kehidupan bawah laut yang memesona.</p></div>
+          </article>
+          <article class="destination-card" data-category="budaya">
+            <img src="https://media.rezgo.com/2384/144980/178878.jpg" alt="Stupa Candi Borobudur saat matahari terbit" loading="lazy">
+            <div class="card-gradient"></div><div class="destination-number">02 — JAWA TENGAH</div>
+            <div class="destination-copy"><span class="tag-light">CULTURAL HERITAGE</span><h3>Borobudur</h3><p>Mahakarya arsitektur batu dan perjalanan sejarah yang sarat makna.</p></div>
+          </article>
+          <article class="destination-card" data-category="alam bahari">
+            <img src="https://www.civitatis.com/f/indonesia/labuan-bajo/tour-lancha-parque-komodo-589x392.jpg" alt="Lanskap bukit dan teluk di kawasan Taman Nasional Komodo" loading="lazy" onerror="this.style.display='none'">
+            <div class="card-gradient"></div><div class="destination-number">03 — NUSA TENGGARA TIMUR</div>
+            <div class="destination-copy"><span class="tag-light">ISLAND ESCAPE</span><h3>Labuan Bajo</h3><p>Pintu gerbang menuju pulau-pulau eksotis dan Taman Nasional Komodo.</p></div>
+          </article>
+          <article class="destination-card" data-category="alam budaya">
+            <img src="https://cdn.audleytravel.com/1920/1371/60/16026168-aerial-view-of-lake-toba-sumatra.jpg" alt="Bentang Danau Toba di Sumatra Utara" loading="lazy">
+            <div class="card-gradient"></div><div class="destination-number">04 — SUMATRA UTARA</div>
+            <div class="destination-copy"><span class="tag-light">NATURE & CULTURE</span><h3>Danau Toba</h3><p>Danau vulkanik luas dengan warisan budaya Batak di Pulau Samosir.</p></div>
+          </article>
+          <article class="destination-card" data-category="bahari alam">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Surfers_explore_the_mentawai_islands.jpg?width=1280" alt="Peselancar di Kepulauan Mentawai, Sumatra Barat" loading="lazy">
+            
+            <div class="card-gradient"></div><div class="destination-number">05 - KEPULAUAN MENTAWAI</div>
+            <div class="destination-copy"><span class="tag-light">WEST SUMATRA - ISLANDS</span><h3>Kepulauan Mentawai</h3><p>Pulau-pulau tropis dengan pantai, hutan, kehidupan masyarakat Mentawai, dan ombak yang dikenal para peselancar.</p></div>
+          </article>
+          <article class="destination-card" data-category="budaya">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jam_gadang_bukittinggi.jpg?width=1200" alt="Jam Gadang di Bukittinggi, Sumatra Barat" loading="lazy">
+            <div class="card-gradient"></div><div class="destination-number">06 - BUKITTINGGI</div>
+            <div class="destination-copy"><span class="tag-light">MINANGKABAU LANDMARK</span><h3>Jam Gadang</h3><p>Menara jam ikonik di pusat Bukittinggi dan salah satu penanda kota yang paling dikenal di Sumatra Barat.</p></div>
+          </article>
+          <article class="destination-card" data-category="alam">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ngarai_Sianok.jpg?width=1200" alt="Lembah Ngarai Sianok di Bukittinggi" loading="lazy">
+            
+            <div class="card-gradient"></div><div class="destination-number">07 - AGAM</div>
+            <div class="destination-copy"><span class="tag-light">NATURE & CULTURE</span><h3>Ngarai Sianok</h3><p>Lembah hijau di sekitar Bukittinggi dengan panorama tebing dan jalur alam yang khas.</p></div>
+          </article>
+          <article class="destination-card" data-category="alam">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dispar_Lembah_Harau.jpg?width=1200" alt="Lembah Harau dengan tebing dan sawah di Sumatra Barat" loading="lazy">
+            
+            <div class="card-gradient"></div><div class="destination-number">08 - LIMA PULUH KOTA</div>
+            <div class="destination-copy"><span class="tag-light">NATURE ESCAPE</span><h3>Lembah Harau</h3><p>Lanskap lembah dengan tebing batu tinggi, persawahan, dan air terjun di Kabupaten Lima Puluh Kota.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-symbol"><span></span><span></span><span></span></span><span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span></a><p>Temukan keindahan alam, kekayaan budaya, dan keramahan Indonesia. Perjalananmu, cerita baru.</p></div>
+      <div class="footer-column"><strong>Jelajahi</strong><a href="destinasi.html">Destinasi</a><a href="budaya.html">Budaya</a><a href="hotel.html">Hotel</a><a href="rencana.html">Pemesanan</a></div>
+      <div class="footer-column"><strong>Informasi</strong><a href="tentang.html">FAQ perjalanan</a></div>
+      
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Indonesian Tourism</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'id',includedLanguages:'en',autoDisplay:false},'google_translate_element');}</script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+</body>
+</html>

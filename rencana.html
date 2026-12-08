@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d302b">
+  <meta name="description" content="Rencanakan Perjalanan ? jelajahi pesona Indonesia.">
+  <title>Rencanakan Perjalanan | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span><span class="top-dot"></span> Wonderful Indonesia · Explore more, discover yourself</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Indonesian Tourism beranda">
+        <span class="brand-symbol"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Menu utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link" href="destinasi.html">Destinasi</a>
+        <a class="nav-link" href="budaya.html">Budaya</a>
+        <a class="nav-link" href="hotel.html">Hotel</a>
+        <a class="nav-link" href="tentang.html">Tentang</a>
+        <a class="nav-cta" href="rencana.html">Rencanakan perjalanan <span>↗</span></a>
+      </nav>
+      <div class="nav-tools" aria-label="Pengaturan bahasa dan mata uang">
+        <label class="language-control"><span aria-hidden="true">文</span><select id="languageSelect" aria-label="Pilih bahasa"><option value="id">Indonesia</option><option value="en">English</option></select></label>
+        <button class="currency-toggle" id="currencyToggle" type="button" aria-expanded="false" aria-controls="currencyPanel">IDR <span>⌄</span></button>
+        <div class="currency-panel" id="currencyPanel" hidden>
+          <label for="displayCurrency">Tampilkan semua harga dalam</label><select class="display-currency" id="displayCurrency" aria-label="Pilih mata uang"><option value="IDR">Rupiah (IDR)</option><option value="USD">Dolar AS (USD)</option></select><label class="converter-label" for="idrAmount">Konversi nominal lain dari IDR ke USD</label>
+          <div class="currency-input-row"><span>Rp</span><input id="idrAmount" type="number" min="0" step="1000" value="1000000" inputmode="decimal"></div>
+          <output id="usdAmount" for="idrAmount">Memuat kurs…</output>
+          <small id="exchangeRateNote" aria-live="polite">Kurs diperbarui otomatis.</small>
+        </div>
+        <div id="google_translate_element" class="google-translate-widget" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="booking-section section-pad" id="pesan">
+      <div class="container booking-grid">
+        <div class="booking-intro"><div class="section-kicker light-kicker">06 / PLAN YOUR JOURNEY</div><p class="overline">MULAI PETUALANGANMU</p><h2>Perjalanan impian<br>dimulai <em>di sini.</em></h2><p>Isi detail perjalanan untuk melihat estimasi biaya dan membuat ringkasan pemesanan demo.</p><div class="booking-promise"><span>01</span><p><strong>Atur perjalanan</strong><small>Pilih hotel, tanggal, dan jumlah kamar.</small></p></div><div class="booking-promise"><span>02</span><p><strong>Periksa estimasi</strong><small>Total dihitung otomatis sebagai simulasi biaya.</small></p></div><div class="booking-promise"><span>03</span><p><strong>Buat ringkasan</strong><small>Unduh atau cetak konfirmasi demo.</small></p></div></div>
+        <div class="booking-form-card">
+          <div class="form-title"><div><span class="form-step">BOOKING REQUEST</span><h3>Rencanakan perjalanan</h3></div><span class="form-spark">✳</span></div>
+          <form id="bookingForm" novalidate>
+            <div class="form-row"><label class="form-control full"><span>Destinasi</span><select id="bookingDestination" required><option value="Bali">Bali</option><option value="Yogyakarta">Yogyakarta</option><option value="Labuan Bajo">Labuan Bajo</option><option value="Raja Ampat">Raja Ampat</option><option value="Borobudur">Borobudur</option><option value="Danau Toba">Danau Toba</option><option value="Padang">Padang</option><option value="Medan">Medan</option></select></label></div>
+            <div class="form-row"><label class="form-control"><span>Hotel pilihan</span><select id="bookingHotel" required><option value="apurva">The Apurva Kempinski Bali</option><option value="tentrem">Hotel Tentrem Yogyakarta</option><option value="meruorah">Meruorah Komodo Labuan Bajo</option><option value="pangeran">Pangeran Beach Hotel</option><option value="jwmedan">JW Marriott Hotel Medan</option></select></label><label class="form-control"><span>Jumlah kamar</span><select id="roomCount"><option value="1">1 kamar</option><option value="2">2 kamar</option><option value="3">3 kamar</option><option value="4">4 kamar</option></select></label></div>
+            <div class="form-row"><label class="form-control"><span>Check-in</span><input id="checkIn" type="date" required></label><label class="form-control"><span>Check-out</span><input id="checkOut" type="date" required></label></div>
+            <div class="form-row"><label class="form-control"><span>Nama pemesan</span><input id="guestName" type="text" placeholder="Nama lengkap" minlength="2" required></label><label class="form-control"><span>Email aktif</span><input id="guestEmail" type="email" placeholder="nama@email.com" required></label></div>
+            <div class="form-row"><label class="form-control"><span>Jumlah tamu</span><select id="guestCount"><option value="1">1 orang</option><option value="2" selected>2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option><option value="6">6 orang</option></select></label><label class="form-control"><span>Metode pembayaran (demo)</span><select id="paymentMethod"><option value="Transfer bank (simulasi)">Transfer bank</option><option value="QRIS (simulasi)">QRIS</option><option value="Kartu kredit (simulasi)">Kartu kredit</option></select></label></div>
+            <div class="price-summary"><div class="price-summary-top"><span>Estimasi biaya</span><span id="nightLabel">Pilih tanggal menginap</span></div><div class="price-line"><span>Biaya kamar</span><strong id="roomSubtotal">Rp0</strong></div><div class="price-line"><span>Biaya tambahan demo (11%)</span><strong id="taxAmount">Rp0</strong></div><div class="price-total"><span>Total estimasi</span><strong id="grandTotal">Rp0</strong></div></div>
+            <label class="demo-check"><input type="checkbox" id="agreeDemo" required><span>Saya memahami bahwa ini adalah <strong>simulasi pemesanan tugas</strong>, bukan transaksi hotel sungguhan.</span></label>
+            <button class="btn btn-submit" type="submit">Buat pemesanan demo <span>↗</span></button>
+            <p class="form-footnote">Tidak ada pembayaran sungguhan yang diproses. Jangan masukkan informasi kartu atau rekening.</p>
+          </form>
+          <div class="booking-result" id="bookingResult" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-symbol"><span></span><span></span><span></span></span><span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span></a><p>Temukan keindahan alam, kekayaan budaya, dan keramahan Indonesia. Perjalananmu, cerita baru.</p></div>
+      <div class="footer-column"><strong>Jelajahi</strong><a href="destinasi.html">Destinasi</a><a href="budaya.html">Budaya</a><a href="hotel.html">Hotel</a><a href="rencana.html">Pemesanan</a></div>
+      <div class="footer-column"><strong>Informasi</strong><a href="tentang.html">FAQ perjalanan</a></div>
+      
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Indonesian Tourism</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'id',includedLanguages:'en',autoDisplay:false},'google_translate_element');}</script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+</body>
+</html>

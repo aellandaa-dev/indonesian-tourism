@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d302b">
+  <meta name="description" content="Budaya Nusantara ? jelajahi pesona Indonesia.">
+  <title>Budaya Nusantara | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span><span class="top-dot"></span> Wonderful Indonesia · Explore more, discover yourself</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Indonesian Tourism beranda">
+        <span class="brand-symbol"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Menu utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link" href="destinasi.html">Destinasi</a>
+        <a class="nav-link active" href="budaya.html">Budaya</a>
+        <a class="nav-link" href="hotel.html">Hotel</a>
+        <a class="nav-link" href="tentang.html">Tentang</a>
+        <a class="nav-cta" href="rencana.html">Rencanakan perjalanan <span>↗</span></a>
+      </nav>
+      <div class="nav-tools" aria-label="Pengaturan bahasa dan mata uang">
+        <label class="language-control"><span aria-hidden="true">文</span><select id="languageSelect" aria-label="Pilih bahasa"><option value="id">Indonesia</option><option value="en">English</option></select></label>
+        <button class="currency-toggle" id="currencyToggle" type="button" aria-expanded="false" aria-controls="currencyPanel">IDR <span>⌄</span></button>
+        <div class="currency-panel" id="currencyPanel" hidden>
+          <label for="displayCurrency">Tampilkan semua harga dalam</label><select class="display-currency" id="displayCurrency" aria-label="Pilih mata uang"><option value="IDR">Rupiah (IDR)</option><option value="USD">Dolar AS (USD)</option></select><label class="converter-label" for="idrAmount">Konversi nominal lain dari IDR ke USD</label>
+          <div class="currency-input-row"><span>Rp</span><input id="idrAmount" type="number" min="0" step="1000" value="1000000" inputmode="decimal"></div>
+          <output id="usdAmount" for="idrAmount">Memuat kurs…</output>
+          <small id="exchangeRateNote" aria-live="polite">Kurs diperbarui otomatis.</small>
+        </div>
+        <div id="google_translate_element" class="google-translate-widget" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="story-section section-pad">
+      <div class="container story-grid">
+        <div class="story-image-wrap"><img src="https://d2mgzmtdeipcjp.cloudfront.net/files/good/2026/02/24/17719202780779.jpg" alt="Pertunjukan Tari Kecak di Bali" loading="lazy"><div class="image-stamp"><strong>100%</strong><span>LOCAL<br>STORIES</span></div></div>
+        <div class="story-content"><div class="section-kicker">03 / BEYOND THE LANDSCAPE</div><p class="overline">LEBIH DARI SEKADAR PERJALANAN</p><h2>Temukan jiwa<br>Indonesia lewat<br><em>cerita lokal.</em></h2><p class="story-desc">Kenali tradisi, temui para perajin, dengarkan musik daerah, dan rasakan keramahan masyarakat setempat. Perjalanan terbaik adalah perjalanan yang meninggalkan kesan sekaligus memberi makna.</p></div>
+      </div>
+    </section>
+    <section class="culture-section section-pad" id="budaya">
+      <div class="container">
+        <div class="section-heading culture-heading">
+          <div><div class="section-kicker">04 / CULTURE & HERITAGE</div><p class="overline">WARISAN YANG TERUS HIDUP</p><h2>Ragam budaya <em>Nusantara.</em></h2></div>
+          <p class="heading-note">Setiap suku, daerah, dan komunitas memiliki ekspresi budaya yang khas. Kenali keistimewaannya dengan rasa hormat.</p>
+        </div>
+        <div class="culture-tabs" role="group" aria-label="Filter budaya">
+          <button class="culture-tab active" data-culture-filter="all">Semua</button>
+          <button class="culture-tab" data-culture-filter="tarian">Tarian</button>
+          <button class="culture-tab" data-culture-filter="tradisi">Upacara & tradisi</button>
+          <button class="culture-tab" data-culture-filter="seni">Seni & kerajinan</button>
+        </div>
+        <div class="culture-grid" id="cultureGrid">
+          <article class="culture-card" data-culture="tarian"><div class="culture-img"><img src="https://d2mgzmtdeipcjp.cloudfront.net/files/good/2026/02/24/17719202780779.jpg" alt="Pementasan tari tradisional Bali" loading="lazy"><span class="origin-pill">BALI</span></div><div class="culture-body"><span class="culture-type">TARIAN TRADISIONAL</span><h3>Tari Kecak</h3><p>Pertunjukan kelompok dengan paduan suara “cak” yang membawakan fragmen kisah Ramayana. Keunikannya terletak pada irama vokal para penari, bukan iringan gamelan.</p></div></article>
+          <article class="culture-card" data-culture="tarian"><div class="culture-img"><img src="https://indonesiakaya.com/wp-content/uploads/2020/10/tari_saman_ie_1200.jpg" alt="Penari Tari Saman dari Aceh dalam formasi berkelompok" loading="lazy"><span class="origin-pill">ACEH</span></div><div class="culture-body"><span class="culture-type">TARIAN TRADISIONAL</span><h3>Tari Saman</h3><p>Gerak tepuk tangan dan bahu yang serempak menjadi simbol kekompakan, disiplin, kebersamaan, dan pesan moral dalam syairnya.</p></div></article>
+          <article class="culture-card" data-culture="tarian"><div class="culture-img"><img src="https://ik.imagekit.io/tvlk/blog/2025/09/1620px-Tor-Tor_Dance.webp?tr=q-70%2Cc-at_max%2Cw-1000%2Ch-600" alt="Penari Tari Tor-Tor mengenakan busana adat Batak" loading="lazy"><span class="origin-pill">SUMATRA UTARA</span></div><div class="culture-body"><span class="culture-type">TARIAN ADAT</span><h3>Tari Tor-Tor</h3><p>Tarian masyarakat Batak yang diiringi gondang. Hadir dalam acara adat, penyambutan tamu, dan perayaan sebagai ungkapan hormat serta syukur.</p></div></article>
+          <article class="culture-card" data-culture="tradisi"><div class="culture-img"><img src="https://i0.wp.com/www.infobudaya.net/wp-content/uploads/2017/09/ngaben2.jpg?fit=800%2C536&ssl=1" alt="Prosesi upacara Ngaben di Bali" loading="lazy"><span class="origin-pill">BALI</span></div><div class="culture-body"><span class="culture-type">UPACARA ADAT</span><h3>Ngaben</h3><p>Bagian dari Pitra Yadnya, yakni penghormatan kepada orang yang telah meninggal dan leluhur. Makna serta rangkaiannya mengikuti tradisi desa adat.</p></div></article>
+          <article class="culture-card" data-culture="seni"><div class="culture-img"><img src="https://img.jakpost.net/c/2018/10/04/2018_10_04_55471_1538650110._large.jpg" alt="Perajin menggambar motif batik menggunakan canting" loading="lazy"><span class="origin-pill">JAWA</span></div><div class="culture-body"><span class="culture-type">SENI KRIYA</span><h3>Batik</h3><p>Kain bermotif yang dibuat melalui teknik perintang warna, termasuk penggunaan malam. Ragam motif berkembang dengan ciri dan filosofi daerah masing-masing.</p></div></article>
+          <article class="culture-card" data-culture="seni"><div class="culture-img"><img src="https://www.notoprojo.id/wp-content/uploads/2022/07/IMG-20220714-WA0011.jpg" alt="Dalang memainkan wayang kulit di balik kelir" loading="lazy"><span class="origin-pill">JAWA</span></div><div class="culture-body"><span class="culture-type">SENI PERTUNJUKAN</span><h3>Wayang Kulit</h3><p>Seni bercerita dengan tokoh kulit, dalang, kelir, dan iringan gamelan. Lakonnya menyampaikan nilai moral, filosofi, serta kearifan lokal.</p></div></article>
+          <article class="culture-card" data-culture="tradisi"><div class="culture-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Meriahnya%20Festival%20Tabuik%20Pariaman%20Sumatera%20Barat.jpg?width=960" alt="Prosesi Festival Tabuik di Pariaman, Sumatra Barat" loading="lazy"><span class="origin-pill">PARIAMAN - SUMATRA BARAT</span></div><div class="culture-body"><span class="culture-type">TRADISI & FESTIVAL</span><h3>Hoyak Tabuik</h3><p>Tradisi masyarakat Pariaman yang menampilkan arak-arakan tabuik dan iringan gandang tasa. Puncak prosesi menjadi perayaan budaya bersama warga dan pengunjung.</p></div></article>
+        </div>
+        <p class="culture-note">Catatan budaya: upacara adat dan keagamaan merupakan praktik hidup masyarakat. Pengunjung perlu menghormati aturan lokal, berpakaian sopan, meminta izin sebelum memotret, dan tidak mengganggu jalannya prosesi.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-symbol"><span></span><span></span><span></span></span><span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span></a><p>Temukan keindahan alam, kekayaan budaya, dan keramahan Indonesia. Perjalananmu, cerita baru.</p></div>
+      <div class="footer-column"><strong>Jelajahi</strong><a href="destinasi.html">Destinasi</a><a href="budaya.html">Budaya</a><a href="hotel.html">Hotel</a><a href="rencana.html">Pemesanan</a></div>
+      <div class="footer-column"><strong>Informasi</strong><a href="tentang.html">FAQ perjalanan</a></div>
+      
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Indonesian Tourism</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'id',includedLanguages:'en',autoDisplay:false},'google_translate_element');}</script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+</body>
+</html>

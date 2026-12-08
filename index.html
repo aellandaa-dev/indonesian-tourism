@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d302b">
+  <meta name="description" content="Jelajahi Pesona Nusantara, destinasi, dan budaya Indonesia.">
+  <title>Jelajahi Pesona Nusantara | Indonesian Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span><span class="top-dot"></span> Wonderful Indonesia · Explore more, discover yourself</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Indonesian Tourism beranda">
+        <span class="brand-symbol"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Menu utama">
+        <a class="nav-link active" href="index.html">Beranda</a>
+        <a class="nav-link" href="destinasi.html">Destinasi</a>
+        <a class="nav-link" href="budaya.html">Budaya</a>
+        <a class="nav-link" href="hotel.html">Hotel</a>
+        <a class="nav-link" href="tentang.html">Tentang</a>
+        <a class="nav-cta" href="rencana.html">Rencanakan perjalanan <span>↗</span></a>
+      </nav>
+      <div class="nav-tools" aria-label="Pengaturan bahasa dan mata uang">
+        <label class="language-control"><span aria-hidden="true">文</span><select id="languageSelect" aria-label="Pilih bahasa"><option value="id">Indonesia</option><option value="en">English</option></select></label>
+        <button class="currency-toggle" id="currencyToggle" type="button" aria-expanded="false" aria-controls="currencyPanel">IDR <span>⌄</span></button>
+        <div class="currency-panel" id="currencyPanel" hidden>
+          <label for="displayCurrency">Tampilkan semua harga dalam</label><select class="display-currency" id="displayCurrency" aria-label="Pilih mata uang"><option value="IDR">Rupiah (IDR)</option><option value="USD">Dolar AS (USD)</option></select><label class="converter-label" for="idrAmount">Konversi nominal lain dari IDR ke USD</label>
+          <div class="currency-input-row"><span>Rp</span><input id="idrAmount" type="number" min="0" step="1000" value="1000000" inputmode="decimal"></div>
+          <output id="usdAmount" for="idrAmount">Memuat kurs…</output>
+          <small id="exchangeRateNote" aria-live="polite">Kurs diperbarui otomatis.</small>
+        </div>
+        <div id="google_translate_element" class="google-translate-widget" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Jelajahi Indonesia">
+      <div class="hero-bg"></div>
+      <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="https://commons.wikimedia.org/wiki/Special:FilePath/Wayag%20Island,%20Raja%20Ampat%20(14280693998).jpg?width=1600" aria-label="Video pemandangan alam Indonesia">
+        <source src="assets/videos/pesona_indonesia.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="eyebrow light"><span></span> THE ARCHIPELAGO OF WONDERS</div>
+        <h1>Satu negeri,<br><em>ribuan cerita.</em></h1>
+        <p class="hero-lead">Dari birunya laut timur hingga hangatnya tradisi di setiap sudut negeri. Temukan pengalaman yang hanya bisa kamu temukan di Indonesia.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="destinasi.html">Jelajahi Indonesia <span>↗</span></a>
+          <a class="text-link light-link" href="budaya.html">Kenali budaya kami <span>→</span></a>
+        </div>
+        <div class="hero-caption"><span class="caption-line"></span><span>KEINDAHAN ALAM · INDONESIA</span></div>
+      </div>
+      <div class="hero-index"><strong>01</strong><span>/</span><small>04</small></div>
+      <button class="hero-video-toggle" id="heroVideoToggle" type="button" aria-label="Jeda video latar" aria-pressed="false">Jeda video</button>
+      <div class="hero-side-note">DISCOVER THE EXTRAORDINARY</div>
+    </section>
+    <section class="quick-search" aria-label="Cari inspirasi perjalanan">
+      <div class="container">
+        <form class="search-panel" id="quickSearchForm">
+          <label class="search-field search-destination">
+            <span class="field-icon">⌖</span>
+            <span class="field-copy"><small>Mau ke mana?</small><input id="quickDestination" type="text" placeholder="Cari destinasi Indonesia" list="destinationOptions" autocomplete="off"></span>
+            <datalist id="destinationOptions"><option value="Bali"><option value="Raja Ampat"><option value="Borobudur"><option value="Labuan Bajo"><option value="Danau Toba"><option value="Yogyakarta"></datalist>
+          </label>
+          <label class="search-field">
+            <span class="field-icon">▦</span>
+            <span class="field-copy"><small>Tanggal berangkat</small><input id="quickDate" type="date"></span>
+          </label>
+          <label class="search-field search-guests">
+            <span class="field-icon">♙</span>
+            <span class="field-copy"><small>Wisatawan</small><select id="quickGuests"><option value="1">1 orang</option><option value="2" selected>2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5+ orang</option></select></span>
+          </label>
+          <button class="btn btn-search" type="submit">Temukan <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+    <section class="intro-section section-pad">
+      <div class="container intro-grid">
+        <div class="section-kicker">01 / INTRODUCING INDONESIA</div>
+        <div class="intro-main">
+          <p class="overline">SELAMAT DATANG DI NUSANTARA</p>
+          <h2>Keindahan yang tak<br>pernah <em>bercerita sama.</em></h2>
+        </div>
+        <div class="intro-side">
+          <p>Indonesia adalah pertemuan alam, budaya, dan keramahan. Setiap pulau punya ritme, rasa, dan kisah yang berbeda—semuanya menunggu untuk kamu jelajahi.</p>
+          
+        </div>
+      </div>
+      <div class="container feature-strip">
+        <div class="feature-item"><span class="feature-num">17.000+</span><span class="feature-label">Pulau di Nusantara</span></div>
+        <div class="feature-item"><span class="feature-num">300+</span><span class="feature-label">Kelompok etnik</span></div>
+        <div class="feature-item"><span class="feature-num">5.000 km</span><span class="feature-label">Bentang kepulauan</span></div>
+        <div class="feature-quote">“Berbeda-beda, namun tetap satu.” <span>— Bhinneka Tunggal Ika</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-symbol"><span></span><span></span><span></span></span><span class="brand-copy"><strong>INDONESIAN</strong><small>TOURISM</small></span></a><p>Temukan keindahan alam, kekayaan budaya, dan keramahan Indonesia. Perjalananmu, cerita baru.</p></div>
+      <div class="footer-column"><strong>Jelajahi</strong><a href="destinasi.html">Destinasi</a><a href="budaya.html">Budaya</a><a href="hotel.html">Hotel</a><a href="rencana.html">Pemesanan</a></div>
+      <div class="footer-column"><strong>Informasi</strong><a href="tentang.html">FAQ perjalanan</a></div>
+      
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Indonesian Tourism</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'id',includedLanguages:'en',autoDisplay:false},'google_translate_element');}</script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+</body>
+</html>
